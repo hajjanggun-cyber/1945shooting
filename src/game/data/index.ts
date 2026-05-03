@@ -1,0 +1,41 @@
+export {
+  ASSET_DIRECTORIES,
+  BACKGROUND_ASSET_KEYS,
+  BACKGROUND_ASSETS,
+  BOSS_ASSET_KEYS,
+  BOSS_ASSETS,
+  BULLET_ASSET_KEYS,
+  BULLET_ASSETS,
+  EFFECT_ASSET_KEYS,
+  EFFECT_ASSETS,
+  ENEMY_ASSET_KEYS,
+  ENEMY_ASSETS,
+  GAME_ASSETS,
+  PLANE_ASSET_KEYS,
+  PLANE_ASSETS,
+  UI_ASSET_KEYS,
+  UI_ASSETS,
+  type AssetCategory,
+  type AssetDisplayConfig,
+  type AssetLoadType,
+  type FallbackTextureKind,
+  type GameAssetDefinition,
+} from './assets';
+export { EARLY_GAME_ENEMY_TABLE, SMALL_ENEMY_CONFIG } from './enemies';
+export {
+  DEFAULT_PLANE_TYPE,
+  getPlaneConfig,
+  isPlaneType,
+  PLANE_CONFIGS,
+  PLANE_SELECT_ORDER,
+  type PlaneConfig,
+  type PlaneFirePattern,
+  type PlaneFirePatternShot,
+  type PlaneType,
+} from './planes';
+export {
+  CHAPTER_ONE_STAGE,
+  STAGE_SEQUENCE,
+  type StageConfig,
+  type StageDifficultyCurve,
+} from './stages';

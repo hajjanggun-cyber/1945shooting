@@ -1,0 +1,12 @@
+name = "sky-front-1945-ranking-api"
+main = "worker/index.ts"
+compatibility_date = "2026-05-03"
+workers_dev = true
+
+[vars]
+CORS_ORIGIN = "*"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sky-front-1945-scores"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
